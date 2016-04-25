@@ -13,6 +13,8 @@ BGBM's stable identifier system and how to get rdf data. Up to now we do not pro
 - https://www.researchgate.net/publication/267864408_Strategies_for_improved_cooperation_and_interoperability_between_infrastructures
 - http://cetaf.org/sites/default/files/cetaf-istc_stable_identifiers_poster50x70.pdf
 - http://herbal.rbge.info/index.php?uri=http://herbarium.bgbm.org/object/B100068798
+- latest catalog (with coordinates and collector): http://herbarium-dev.bgbm.org/object/
+
 
 NHM's data portal and CKAN docs:
 - http://data.nhm.ac.uk/about/download
