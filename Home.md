@@ -6,3 +6,11 @@ Feel free to edit this at will.
 
 - Naturalis API docs: http://docs.biodiversitydata.nl/en/latest/
 - Naturalis API Javadoc: http://naturalis.github.io/naturalis_data_api/javadoc/
+
+BGBM's stable identifier system and how to get rdf data. Up to now we do not provide an api to search for names:
+
+- http://cetafidentifiers.biowikifarm.net/wiki/
+- https://www.researchgate.net/publication/267864408_Strategies_for_improved_cooperation_and_interoperability_between_infrastructures
+- http://cetaf.org/sites/default/files/cetaf-istc_stable_identifiers_poster50x70.pdf
+- http://herbal.rbge.info/index.php?uri=http://herbarium.bgbm.org/object/B100068798
+
