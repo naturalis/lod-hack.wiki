@@ -22,3 +22,8 @@ NHM's data portal and CKAN docs:
 
 VIAF: Virtual International Authority File
 - https://viaf.org/
+
+Query the Naturalis API by collector name:
+- http://172.16.45.93:8080/v0/specimen/search/?gatheringEvent.gatheringAgents.fullName=Laegaard,%20S
+
+Query the Naturalis API by full scientific name currently not possible. Workaround (if possible): provide genus and specific epithet: http://api.biodiversitydata.nl/v0/specimen/name-search/?genus=parus&specificEpithet=major
