@@ -5,3 +5,4 @@ This is simply intended to aggregate links and info on our respective APIs so we
 Feel free to edit this at will.
 
 - Naturalis API docs: http://docs.biodiversitydata.nl/en/latest/
+- Javadoc: http://naturalis.github.io/naturalis_data_api/javadoc/
