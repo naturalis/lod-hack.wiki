@@ -12,3 +12,6 @@ http://viaf.org/viaf/29584945
 Adolf Engler
 https://en.wikipedia.org/wiki/Adolf_Engler
 http://viaf.org/viaf/73914023
+
+Sloane, Hans, Sir, 1660-1753
+http://viaf.org/viaf/77959
