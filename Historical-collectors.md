@@ -6,7 +6,7 @@ http://viaf.org/viaf/52473567
 Wallich, Nathaniel, 1786-1854 (present at B (176 counts))
 http://viaf.org/viaf/9962177
 
-John Ray - 1627
+John Ray - 1627 (not present at B)
 http://viaf.org/viaf/29584945
 
 Adolf Engler (present at B (200 counts))
