@@ -22,6 +22,8 @@ BGBM REST:
 - Example: http://ww2.bgbm.org/rest/herb/name/Eriocaulon%20atratum
 - Genus (exact match)  http://ww2.bgbm.org/rest/herb/genus/#genusstring#
 - Example: http://ww2.bgbm.org/rest/herb/genus/Eriocaulon
+- VIAFID http://ww2.bgbm.org/rest/herb/viafid/#viafid#
+- Example http://ww2.bgbm.org/rest/herb/viafid/73914023
 
 NHM's data portal and CKAN docs:
 - http://data.nhm.ac.uk/about/download
