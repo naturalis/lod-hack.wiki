@@ -14,7 +14,13 @@ BGBM's stable identifier system and how to get rdf data. Up to now we do not pro
 - http://cetaf.org/sites/default/files/cetaf-istc_stable_identifiers_poster50x70.pdf
 - http://herbal.rbge.info/index.php?uri=http://herbarium.bgbm.org/object/B100068798
 - latest catalog (with coordinates and collector): http://herbarium-dev.bgbm.org/object/
-- BGBM REST: http://ww2.bgbm.org/rest/herb/collector/wallich
+BGBM REST:
+- Collector (with "%" at the beginning and the end)  http://ww2.bgbm.org/rest/herb/collector/#collectorstring#
+- Example: http://ww2.bgbm.org/rest/herb/collector/wallich
+- ScientificName (with "%" at the beginning)  http://ww2.bgbm.org/rest/herb/name/#scientificnamestring#
+- Example: http://ww2.bgbm.org/rest/herb/name/Eriocaulon atratum
+- Genus (exact match)  http://ww2.bgbm.org/rest/herb/genus/#genusstring#
+- Example: http://ww2.bgbm.org/rest/herb/genus/Eriocaulon
 
 NHM's data portal and CKAN docs:
 - http://data.nhm.ac.uk/about/download
