@@ -13,7 +13,7 @@ Adolf Engler (present at B (200 counts))
 https://en.wikipedia.org/wiki/Adolf_Engler
 http://viaf.org/viaf/73914023
 
-Sloane, Hans, Sir, 1660-1753
+Sloane, Hans, Sir, 1660-1753 (not present at B)
 http://viaf.org/viaf/77959
 
 Sellow, Friedrich 1789-1831 (present at B (1159 counts))
