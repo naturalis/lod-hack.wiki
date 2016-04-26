@@ -19,7 +19,7 @@ BGBM REST:
 - Collector (with "%" at the beginning and the end)  http://ww2.bgbm.org/rest/herb/collector/#collectorstring#
 - Example: http://ww2.bgbm.org/rest/herb/collector/wallich
 - ScientificName (with "%" at the beginning)  http://ww2.bgbm.org/rest/herb/name/#scientificnamestring#
-- Example: http://ww2.bgbm.org/rest/herb/name/Eriocaulon atratum
+- Example: http://ww2.bgbm.org/rest/herb/name/Eriocaulon aratum
 - Genus (exact match)  http://ww2.bgbm.org/rest/herb/genus/#genusstring#
 - Example: http://ww2.bgbm.org/rest/herb/genus/Eriocaulon
 
