@@ -9,7 +9,7 @@ http://viaf.org/viaf/9962177
 John Ray - 1627
 http://viaf.org/viaf/29584945
 
-Adolf Engler
+Adolf Engler (present at B (200 counts))
 https://en.wikipedia.org/wiki/Adolf_Engler
 http://viaf.org/viaf/73914023
 
