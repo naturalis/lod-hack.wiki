@@ -14,6 +14,7 @@ BGBM's stable identifier system and how to get rdf data. Up to now we do not pro
 - http://cetaf.org/sites/default/files/cetaf-istc_stable_identifiers_poster50x70.pdf
 - http://herbal.rbge.info/index.php?uri=http://herbarium.bgbm.org/object/B100068798
 - latest catalog (with coordinates and collector): http://herbarium-dev.bgbm.org/object/
+
 BGBM REST:
 - Collector (with "%" at the beginning and the end)  http://ww2.bgbm.org/rest/herb/collector/#collectorstring#
 - Example: http://ww2.bgbm.org/rest/herb/collector/wallich
