@@ -1,4 +1,4 @@
-[PhyloWS](https://evoinfo.nescent.org/PhyloWS) is the name for a loosely defined design pattern for querying and accessing web services that provide phylogenetic/systematic/taxonomic web services. The general idea is that a common understanding of this pattern should make it easier to design and develop clients with a uniform interface across services. The pattern is as follows:
+[PhyloWS](https://evoinfo.nescent.org/PhyloWS) is the name for a loosely defined design pattern for querying and accessing web services that provide phylogenetic/systematic/taxonomic web data. The general idea is that a common understanding of this pattern should make it easier to design and develop clients with a uniform interface across services. The pattern is as follows:
 
 - services are understood to have different contexts (or projections), such as 'taxon', 'specimen', 'tree', 'matrix', etc.
 - queries can be called on URLs within each of these contexts. Queries might be [CQL](https://www.loc.gov/standards/sru/cql/spec.html) or just CGI query strings. SPARQL is considered out of scope (but very cool).
