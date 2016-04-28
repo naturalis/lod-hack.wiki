@@ -38,3 +38,7 @@ Query the Naturalis API by collector name:
 Query the Naturalis API by full scientific name currently not possible. Workaround (if possible): provide genus and specific epithet: http://api.biodiversitydata.nl/v0/specimen/name-search/?genus=parus&specificEpithet=major
 
 API Suggestion from Joerg for NBA V2: turn list of specimen search results back into a geo map.
+
+##Python script for linking BGBM specimens to Naturalis occurrences by means of coordinates retrieved from Geonames.org
+
+The script can be found in the *geonames* folder. Important: Before it can be used, you will have to create an account on geonames.org, and you need to activate web service access for this account. Then, enter the user name into the script (search for *<insertusernamehere>*); password is not required.
