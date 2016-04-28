@@ -42,3 +42,9 @@ API Suggestion from Joerg for NBA V2: turn list of specimen search results back 
 ####Python script for linking BGBM specimens to Naturalis occurrences by means of coordinates retrieved from Geonames.org
 
 The script can be found in the *geonames* folder. Important: Before it can be used, you will have to create an account on geonames.org, and you need to activate web service access for this account. Then, enter the user name into the script (search for *insertusernamehere*); password is not required.
+
+The script performs the following tasks (a screenshot can be found [here](https://github.com/naturalis/lod-hack/blob/master/geonames/screenshot%20geonames%20script.PNG)):
+- The file *catalogBGBMsmall.xml* is parsed. For each record with a locality description and a country code, the method *findGeonames* is invoked. (There are some manipulations to locality and country code first, please have look at the script.)
+- The locality term and the country code is used to retrieved geonames. In most cases, this will return several hits.
+- From those coordinates, a bounding box is created.
+- This bounding box is used for a geospatial search on the Naturalis API (only the number of records are printed by the script). If the bounding box had been constructed before, it will be skipped, since it would result in an identical request.
